@@ -21,6 +21,8 @@ There are a few configurable items within the config.py file found in the root o
 identifier='test'                                     #establishment identifier
 forwardaddress='6iif8gPT5VmfJ32prCpUTkNLLnjurVsznQ'   #feathercoin forwarding wallet address
 logfile='transaction.csv'                             #transaction logfile
+currency='GBP'                                        #local currency for transaction
+coin='ftc'                                            #coin
 minerfee='0.02'                                       #ammount to pay in miner fess during transfer
 ```
 
