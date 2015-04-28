@@ -1,20 +1,11 @@
 More of a Frequently Anticipated Questions at the moment……
 
-<<<<<<< HEAD
 * <a href="#Name">Where does the name come from?</a>
 * <a href="#ftc">What's feathercoin?</a>
 * <a href="#ftc_1">But isn't feathercoin dead?</a>
 * <a href="#hardware">What hardware does featherPay run on?</a>
 * <a href="#coin">Can I run it for x coin?</a>
 * <a href="#questions">But I have other questions</a>
-=======
-1. <a href="#Name">Where does the name come from?</a>
-1. <a href="#ftc">What's feathercoin?</a>
-1. <a href="#ftc_1">But isn't feathercoin dead?</a>
-1. <a href="#hardware">What hardware does featherPay run on?</a>
-1. <a href="#coin">Can I run it for x coin?</a>
-1. <a href="#questions">But I have other questions</a>
->>>>>>> origin/master
 
 <a name='Name'/>
 ### Where does the name come from?
