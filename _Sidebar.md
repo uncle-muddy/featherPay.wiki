@@ -1,4 +1,6 @@
 * [Home](https://github.com/uncle-muddy/featherPay/wiki)
 * [How it Works](https://github.com/uncle-muddy/featherPay/wiki/How-it-Works)
+* [Hardware](https://github.com/uncle-muddy/featherPay/wiki/Hardware)
 * [Configuration](https://github.com/uncle-muddy/featherPay/wiki/Configuration)
+* [FAQ](https://github.com/uncle-muddy/featherPay/wiki/FAQ)
 * [Thanks](https://github.com/uncle-muddy/featherPay/wiki/Thanks)
