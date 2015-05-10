@@ -3,6 +3,7 @@
 * <a href="#screen">Install the Touch Screen</a>
 * <a href="#daemon">Building the feathercoin daemon</a> 
 * <a href="#featherpay">featherPay Installation</a>
+* <a href="#power">Power Setup</a>
 * <a href="#final">Final Steps</a>
 
 <a name='os'/>
@@ -88,7 +89,7 @@ Give your screen the right oriantation
 
 `sudo nano /boot/config.txt`
 
-Find the line of tect starting `dtoverlay=pitft28r` and make it read `dtoverlay=pitft28r,rotate=0,speed=32000000,fps=20`
+Find the line of text starting `dtoverlay=pitft28r` and make it read `dtoverlay=pitft28r,rotate=0,speed=32000000,fps=20`
 
 make it use the touchscreen by default
 
@@ -162,6 +163,25 @@ sudo pip install requests qrcode image
 and then clone the source code from GitHub
 
 `cd ~/ ; git clone https://github.com/uncle-muddy/featherPay.git`
+
+<a name='power'/>
+### Power Setup
+
+There are two files included with the GitHub repo for dealing with the power supply `pipower.py` and `pipower.sh` they a specifcally written to work with the below circuit and a AdaFruit Bower Boost 500C
+
+[[images/pipower_diagram.png]]
+
+Lets make the script excutable
+
+`sudo chmod 755 /home/featherpay/featherPay/pipower.sh`
+
+Now edit the cron job of root
+
+`sudo crontab -e`
+
+and add the follwoing at the end of the file
+
+`@reboot sh /home/featherpay/featherPay/pipower.sh`
 
 <a name='final'/>
 ### Final Steps
