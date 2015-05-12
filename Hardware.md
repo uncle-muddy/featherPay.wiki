@@ -57,6 +57,12 @@ featherPay needs to be able to talk (or at least this version does) the N150 ada
 Used on featherPay for entering the local currency transaction amount, * is used as the decimal place and # is used for backspace to correct any entry errors
 
 <a name='battery'/>
-### But what about the battery?
+### Power and Battery
 
-The battery element is still being worked on, I have some ideas and am awaiting parts to arrive to get them tested and will update with the detail when I have it.
+Power for the device comes from a Adafruit PowerBoost 500C and a 3.7v @ 3000 mA/h battery pack 
+
+[[images/powerboost_500c.jpg]]
+
+There's a little bit of a circuit to make the shutdown and power off work, and you need to follow the instructions on the [Getting Started] (https://github.com/uncle-muddy/featherPay/wiki/Getting-Started#power)page to get the scripts running.
+
+[[images/pipower_diagram.png]]

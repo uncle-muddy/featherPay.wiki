@@ -183,6 +183,10 @@ and add the follwoing at the end of the file
 
 `@reboot sh /home/featherpay/featherPay/pipower.sh`
 
+Before it's going to work you will need to install rpi.gpio as it's not included in the base image
+
+`sudo pip install rpi.gpio`
+
 <a name='final'/>
 ### Final Steps
 
